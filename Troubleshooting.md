@@ -1,4 +1,6 @@
-*How do I fix an EADDRINUSE error?*
+# Troubleshooting
+
+#### How do I fix an EADDRINUSE error?
 
 on Unix systems, you can type ```killall gulp node```. however, this will also kill
 any other node or gulp processes you have.
