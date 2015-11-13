@@ -1,10 +1,5 @@
 # Login
 
-#### How do I set up gmail to email new users?
-
-edit the `config.js` file with your credentials
-
-
 #### How do I check if a user is logged in on the client side?
 
 use the abstract state, 'cl' (for 'client logged in'), which will redirect to the log in page if the user is not logged in
@@ -35,3 +30,7 @@ nark.router.get('/api/logs', nark.auth.isAuth(), function* logs() {
   }]
 })
 ```
+
+#### How do I remove the login?
+
+simply delete the `users` package, remove the login code from the navbar (/logic/main/config/header.jade), and you're done!
